@@ -1,0 +1,10 @@
+
+streamlit
+scikit-learn==1.6.1
+imbalanced-learn
+xgboost
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
